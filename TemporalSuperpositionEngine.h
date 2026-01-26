@@ -122,5 +122,4 @@ private:
     void BlendCurrentIntoShort(const ImageRGBA& cur);
     void SuperposeBuffers();
 };
-
-} // namespace tx
+}
