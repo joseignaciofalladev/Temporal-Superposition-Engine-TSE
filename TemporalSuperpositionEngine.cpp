@@ -271,9 +271,8 @@ const ImageRGBA& TemporalSuperpositionEngine::ProcessFrame(const ImageRGBA& curr
     return output_;
 }
 
-} // namespace tx
-
-// ---------------------- Example usage ----------------------
+}
+// Example usage
 #ifdef TSE_EXAMPLE_MAIN
 #include <cstdio>
 int main() {
@@ -292,8 +291,9 @@ int main() {
     tse.SetTelemetryCallback([](uint64_t fi, float avgC){ printf("frame %llu avgConf %f\n", (unsigned long long)fi, avgC); });
     for (int i=0;i<10;i++) {
         const ImageRGBA &out = tse.ProcessFrame(cur, depth, motion);
-        // ... output would be used by renderer/compositor
+        // output would be used by renderer/compositor
     }
     return 0;
 }
+
 #endif
