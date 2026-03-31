@@ -1,5 +1,4 @@
 // Implementation of Temporal Superposition Engine (TSE)
-
 #include "TemporalSuperpositionEngine.h"
 
 namespace tx {
@@ -295,5 +294,4 @@ int main() {
     }
     return 0;
 }
-
 #endif
