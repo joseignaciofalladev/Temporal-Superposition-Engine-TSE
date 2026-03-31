@@ -1,4 +1,3 @@
-// TemporalSuperpositionEngine.h
 // Temporal Superposition Engine (TSE) - header
 // Diseño: motor temporal multi-escala para acumulación y estabilización de imágenes.
 // Notas: esta implementación es CPU-side, float RGBA linear images. En producción
